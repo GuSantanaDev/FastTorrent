@@ -5,7 +5,7 @@ Baixa por **link magnet** ou arquivo **.torrent**, com motor próprio: DHT, trac
 troca de metadados (magnet), PEX, pipeline paralelo agressivo, rarest-first, endgame e um
 painel ao vivo no terminal (e opcionalmente no navegador).
 
-> **Honestidade em primeiro lugar:** nenhum programa consegue baixar "em segundos" algo que
+> nenhum programa consegue baixar "em segundos" algo que
 > os seeds não podem entregar. A velocidade final depende de quantos seeds/peers têm o arquivo,
 > da sua conexão e da rota até eles. O que o FastTorrent faz é **extrair o máximo do enxame**:
 > conecta em muitos peers ao mesmo tempo, mantém centenas de KB em voo por conexão, descarta
