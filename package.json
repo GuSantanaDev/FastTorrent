@@ -1,0 +1,18 @@
+{
+  "name": "fasttorrent",
+  "version": "1.0.0",
+  "description": "Cliente BitTorrent de alta velocidade com motor próprio (DHT, magnet, trackers HTTP/UDP, pipeline paralelo)",
+  "type": "module",
+  "bin": {
+    "fasttorrent": "bin/fasttorrent.js"
+  },
+  "scripts": {
+    "start": "node bin/fasttorrent.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "private": true
+}
